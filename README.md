@@ -10,7 +10,7 @@ See more info of this webpage from the original fork at https://academicpages.gi
 
 This assumes you have ruby and nodejs installed (requirements to Academic Pages)
 
-```jekyll exec serve -l -H localhost``` can eb used to generate the HTML and server from localhost:4000. 
+```bundle exec jekyll serve -l -H localhost``` can eb used to generate the HTML and server from localhost:4000. 
 
 Note that updating core templates / configuration files will require you to restart the server.
 ---
