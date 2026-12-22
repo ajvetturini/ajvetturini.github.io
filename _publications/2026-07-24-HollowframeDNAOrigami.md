@@ -1,5 +1,5 @@
 ---
-title: "Automated design of stiffness-tunable DNA origami hollowframes for self-assembling metamaterials"
+title: "Modular Automated Design of DNA Origami Hollowframes for Programmable Lattice Assembly"
 collection: publications
 category: preprints
 permalink: /publication/2026-07-24-HollowframeDNAOrigami
